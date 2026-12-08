@@ -185,6 +185,17 @@ footer a:hover{color:var(--cyan)}
   .slot{grid-template-columns:76px 1fr;gap:12px}
   footer .wrap{grid-template-columns:1fr}
 }
+/* logo wall */
+.allies{margin-bottom:26px;text-align:center}
+.allies .eyebrow{display:block}
+.allies h3{margin-top:8px;font-size:clamp(1.3rem,3vw,1.7rem)}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.logo-card{height:110px;border-radius:16px;background:var(--navy);display:flex;align-items:center;justify-content:center;gap:12px;padding:16px;color:#fff;text-decoration:none}
+.logo-card img{max-height:56px;max-width:100%;object-fit:contain}
+.logo-card .lname{font-family:var(--m);font-weight:700;font-size:1.35rem;letter-spacing:.02em}
+.logo-card.free{background:transparent;border:2px dashed rgba(62,123,246,.45);color:var(--sky);font-family:var(--m);font-size:.95rem}
+.logo-card.free:hover{border-color:var(--sky)}
+@media (max-width:640px){.logos{grid-template-columns:1fr 1fr;gap:10px}.logo-card{height:90px;padding:12px}.logo-card .lname{font-size:1.05rem}.logo-card img{height:30px!important}.logo-card.free{font-size:.82rem}}
 /* sponsor band */
 .sponsor{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;
   background:linear-gradient(135deg,#123063,#0E5C63);color:var(--on-navy);border-radius:22px;padding:34px}
@@ -291,6 +302,16 @@ footer a:hover{color:var(--cyan)}
 </div></section>
 
 <section id="patrocinadores"><div class="wrap">
+  <div class="allies">
+    <span class="eyebrow">// Nos apoyan</span>
+    <h3>Patrocinadores 2026</h3>
+    <div class="logos">
+      <div class="logo-card" title="Devin"><img src="/img/patrocinadores/devin.svg" alt="Devin" style="height:44px"></div>
+      <div class="logo-card" title="Kronus Games"><span class="lname">KRONUS GAMES</span></div>
+      <a class="logo-card free" href="/patrocinio/">+ Tu marca aquí</a>
+      <a class="logo-card free" href="/patrocinio/">+ Tu marca aquí</a>
+    </div>
+  </div>
   <div class="sponsor">
     <div>
       <span class="eyebrow">// Patrocinadores</span>
